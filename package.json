@@ -1,0 +1,38 @@
+{
+  "name": "svg-pixel-animation",
+  "version": "0.1.0",
+  "description": "Interactive pixelated SVG text animation for Next.js with GSAP",
+  "license": "MIT",
+  "keywords": [
+    "svg",
+    "animation",
+    "gsap",
+    "nextjs",
+    "react",
+    "pixel",
+    "tailwind"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/neelshha/svg-pixel-animation.git"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "gsap": "^3.13.0",
+    "next": "^15.3.3",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.8",
+    "@types/node": "^22.15.21",
+    "@types/react": "^19.1.4",
+    "@types/react-dom": "^19.1.5",
+    "tailwindcss": "^4.1.8",
+    "typescript": "^5.8.3"
+  }
+}
